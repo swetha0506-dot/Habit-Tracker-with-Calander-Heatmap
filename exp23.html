@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Habit Tracker</title>
+<link rel="stylesheet" href="exp23.css">
+</head>
+<body>
+
+<header>
+  <h1>📅 Habit Tracker</h1>
+</header>
+
+<div class="container">
+
+  <!-- HEATMAP SECTION -->
+  <section class="heatmap-section">
+    <h2>🔥 Calendar Heatmap</h2>
+    <div id="heatmap" class="heatmap-grid"></div>
+  </section>
+
+  <!-- DAILY LOGGING -->
+  <section class="log-section">
+    <h2>📝 Daily Log</h2>
+    <button onclick="logToday()">Log Today</button>
+    <p id="todayStatus"></p>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section class="insight-section">
+    <h2>📊 Insights</h2>
+    <p>Total Active Days: <span id="totalDays">0</span></p>
+    <p>Current Streak: <span id="streak">0</span></p>
+    <p>Longest Streak: <span id="longestStreak">0</span></p>
+  </section>
+
+</div>
+
+<script src="exp23.js"></script>
+</body>
+</html>

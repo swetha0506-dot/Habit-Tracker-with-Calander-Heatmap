@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43);
+  color: white;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #1abc9c;
+}
+
+.container {
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+}
+
+/* HEATMAP */
+.heatmap-section {
+  background: #2c3e50;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  margin-top: 15px;
+}
+
+.day {
+  width: 100%;
+  padding-top: 100%;
+  position: relative;
+  background: #444;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.day.active {
+  background: #2ecc71;
+}
+
+.day.medium {
+  background: #27ae60;
+}
+
+.day.high {
+  background: #145a32;
+}
+
+/* LOG SECTION */
+.log-section {
+  background: #8e44ad;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.log-section button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* INSIGHTS */
+.insight-section {
+  background: #f39c12;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .heatmap-grid {
+    grid-template-columns: repeat(7, 1fr);
+  }
+}
